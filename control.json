@@ -8,7 +8,8 @@
  "expDate": "2026-12-31",
  "notice": "",
  "mods": {
-  "zero": false
+  "zero": false,
+  "chiller": false
  },
  "xport": {
   "admin": true,
@@ -16,6 +17,6 @@
  },
  "blk": [],
  "lv": 0,
- "updated": "2026-12-16T05:47:58.152Z",
+ "updated": "2026-12-16T05:49:45.743Z",
  "by": "imtiaz.butt"
 }
