@@ -1,7 +1,7 @@
 {
  "v": 1,
  "online": false,
- "offMsg": "The app is blocked because the licence has expired.. Please contact the developer.",
+ "offMsg": "The dashboard is blocked. because the licence has expired. Contact the developer.",
  "maint": false,
  "maintMsg": "The dashboard is under maintenance for updates. Please check back shortly.",
  "expOn": false,
@@ -14,6 +14,6 @@
  },
  "blk": [],
  "lv": 0,
- "updated": "2026-12-31T15:16:48.382Z",
+ "updated": "2026-12-31T15:20:39.763Z",
  "by": "imtiaz.butt"
 }
