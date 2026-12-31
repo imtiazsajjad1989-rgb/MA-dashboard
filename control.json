@@ -1,7 +1,7 @@
 {
  "v": 1,
  "online": false,
- "offMsg": "The dashboard is closed for now. Please contact the admin.",
+ "offMsg": "The dashboard is closed for now. Please contact the developer.",
  "maint": false,
  "maintMsg": "The dashboard is under maintenance for updates. Please check back shortly.",
  "expOn": false,
@@ -14,6 +14,6 @@
  },
  "blk": [],
  "lv": 0,
- "updated": "2026-12-31T14:58:19.897Z",
+ "updated": "2026-12-31T15:03:49.575Z",
  "by": "imtiaz.butt"
 }
