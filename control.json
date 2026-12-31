@@ -1,6 +1,6 @@
 {
  "v": 1,
- "online": true,
+ "online": false,
  "offMsg": "The dashboard is closed for now. Please contact the admin.",
  "maint": false,
  "maintMsg": "The dashboard is under maintenance for updates. Please check back shortly.",
@@ -9,11 +9,11 @@
  "notice": "",
  "mods": {},
  "xport": {
-  "admin": true,
+  "admin": false,
   "book": false
  },
  "blk": [],
  "lv": 0,
- "updated": "2026-12-22T06:58:26.036Z",
+ "updated": "2026-12-31T14:58:19.897Z",
  "by": "imtiaz.butt"
 }
